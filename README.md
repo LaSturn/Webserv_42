@@ -1,3 +1,5 @@
+# Webserv — HTTP/1.1 Server in C++98
+
 *This project has been created as part of the 42 curriculum by lsadikaj, csturny, jiparcer.*
 
 ## Description
@@ -5,6 +7,14 @@
 Webserv is a custom HTTP/1.1 server written in C++98, built from scratch as part of the 42 curriculum. It handles multiple simultaneous client connections using a non-blocking I/O model based on epoll, supports static file serving, file uploads, directory listing, HTTP redirections, and CGI script execution for dynamic content generation.
 
 The server is configured via a NGINX-inspired configuration file and supports multiple virtual servers on different ports and interfaces simultaneously.
+
+## My Contributions
+
+- Design and implementation of the HTTP response module.
+- Development of a non-blocking CGI execution engine.
+- Integration of CGI processes into the epoll event loop.
+- UNIX process management, pipes and partial I/O.
+- Timeout handling, resource management and functional testing.
 
 ## Instructions
 
